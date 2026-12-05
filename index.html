@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>polson</title>
+<meta name="description" content="polson. Building.">
+<meta name="theme-color" content="#0b0d10">
+<style>
+  :root { color-scheme: dark; --bg: #0b0d10; --fg: #e6e8eb; --dim: #6b7480; --line: #1a1f26; --glow: #9fb4c9; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background:
+      radial-gradient(60rem 40rem at 50% 115%, rgba(159,180,201,.10), transparent 60%),
+      linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 100% 48px,
+      linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 48px 100%,
+      var(--bg);
+    color: var(--fg);
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    display: grid; place-items: center; padding: 24px;
+  }
+  body::after { content: ""; position: fixed; inset: 0; pointer-events: none;
+    background: radial-gradient(closest-side at 50% 50%, transparent 40%, var(--bg) 100%); }
+  main { position: relative; z-index: 1; text-align: left; }
+  h1 { margin: 0; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; font-weight: 600;
+    font-size: clamp(44px, 12vw, 104px); letter-spacing: -0.04em; line-height: 1; }
+  p { margin: 18px 0 0 4px; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--dim); }
+  .cur { display: inline-block; width: .6em; height: 1.05em; margin-left: .35em; vertical-align: -.18em; background: var(--glow); animation: blink 1.2s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .cur { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>polson</h1>
+  <p>building<span class="cur" aria-hidden="true"></span></p>
+</main>
+</body>
+</html>
